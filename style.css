@@ -1,0 +1,179 @@
+/* =============================
+   Reset & Base
+   ============================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  background-color: #eaf3f7;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+/* =============================
+   Container
+   ============================= */
+.container {
+  width: 100%;
+  max-width: 660px;
+}
+
+/* =============================
+   Card
+   ============================= */
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+}
+
+/* =============================
+   Card Header (spans full width)
+   ============================= */
+.card__header {
+  grid-column: 1 / -1;
+  background-color: #fff;
+  padding: 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card__header h2 {
+  color: #333;
+}
+
+.card__header .highlight {
+  color: #1eb8a8;
+  font-weight: bold;
+}
+
+.card__header p:last-child {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* =============================
+   Card Plan
+   ============================= */
+.card__plan {
+  background-color: #1eb8a8;
+  color: #fff;
+  padding: 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card__plan h3 {
+  color: #fff;
+}
+
+.card__plan p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 16px;
+}
+
+/* =============================
+   Price
+   ============================= */
+.card__price {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.per-month {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* =============================
+   Button
+   ============================= */
+.btn {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.85rem 1rem;
+  background-color: #c4f13b;
+  color: #333;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.25s ease;
+}
+
+.btn:hover {
+  background-color: #b3df2f;
+}
+
+/* =============================
+   Card Why Us
+   ============================= */
+.card__why-us {
+  background-color: #43d6c7;
+  color: #fff;
+  padding: 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card__why-us h3 {
+  color: #fff;
+}
+
+.card__why-us ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.card__why-us li {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+}
+
+/* =============================
+   Responsive — Mobile
+   ============================= */
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .card__header {
+    padding: 1.5rem;
+  }
+
+  .card__plan,
+  .card__why-us {
+    padding: 1.5rem;
+  }
+}
